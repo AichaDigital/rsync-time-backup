@@ -1,3 +1,6 @@
+> [!WARNING]
+> **⚠️ Repository MOVED / archived.** Development now lives at https://gitlab.castris.com/abkrim/rsync-time-backup — this repository receives no further changes.
+
 ## Rsync time backup
 
 [![Tests](https://github.com/AichaDigital/rsync-time-backup/actions/workflows/tests.yml/badge.svg)](https://github.com/AichaDigital/rsync-time-backup/actions/workflows/tests.yml)
